@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@vueform/vueform": "^1.13.4",
+    "@vueform/vueform": "1.12",
     "vue": "^3.5.22"
   },
   "devDependencies": {
